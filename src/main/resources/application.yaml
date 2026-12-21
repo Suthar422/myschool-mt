@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: school
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+server:
+  port: 8080
