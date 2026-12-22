@@ -22,7 +22,7 @@ services:
       start_period: 30s
 
   school:
-    image: school:0.1.0
+    image: suthar422/school:0.1.0
 
     ports:
       - "8080:8080"
